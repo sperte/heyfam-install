@@ -1,10 +1,10 @@
 {
-  "build": 41,
+  "build": 42,
   "version": "1.0",
-  "notes": "Bug fixes and polish",
-  "built": "2026-12-03T01:44:45Z",
+  "notes": "Provide feedback on dinners!",
+  "built": "2026-12-03T06:25:34Z",
   "manifest": "https://raw.githubusercontent.com/sperte/heyfam-install/main/manifest.plist",
   "page": "https://sperte.github.io/heyfam-install/",
-  "commit": "6126c5f",
-  "model": "HeyFam 8"
+  "commit": "d8a1c3d",
+  "model": "HeyFam 9"
 }
