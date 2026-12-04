@@ -1,10 +1,10 @@
 {
-  "build": 42,
+  "build": 43,
   "version": "1.0",
-  "notes": "Provide feedback on dinners!",
-  "built": "2026-12-03T06:25:34Z",
+  "notes": "More accurate camera preview",
+  "built": "2026-12-04T17:02:57Z",
   "manifest": "https://raw.githubusercontent.com/sperte/heyfam-install/main/manifest.plist",
   "page": "https://sperte.github.io/heyfam-install/",
-  "commit": "d8a1c3d",
+  "commit": "16aa641",
   "model": "HeyFam 9"
 }
